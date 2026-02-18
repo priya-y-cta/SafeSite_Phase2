@@ -1,0 +1,23 @@
+# SafeSite Phase 2: Real-Time Construction Site Safety Detection
+
+## Project Overview
+SafeSite Phase 2 is an AI-powered safety monitoring system designed to enhance construction site safety. Building upon Phase 1, this version focuses on real-time detection of Personal Protective Equipment (PPE) to ensure worker compliance and reduce site accidents.
+
+## Key Features
+* **PPE Detection:** Real-time identification of safety gear like helmets and high-visibility vests.
+* **Worker Presence Monitoring:** Detects the presence of personnel in designated zones.
+* **Alert System:** (Optional: Mention if you have implemented automated alerts or logging).
+
+## Tech Stack
+* **Language:** Python
+* **Computer Vision:** OpenCV
+* **OCR/Detection:** (Mention if using Tesseract, YOLO, or specific AI models)
+* **Backend:** Node.js / Python (depending on your final stack)
+
+## How to Run
+1. Clone the repository:
+   `git clone https://github.com/priya-y-cta/SafeSite_Phase2.git`
+2. Install dependencies:
+   `pip install -r requirements.txt`
+3. Run the application:
+   `python main.py`
